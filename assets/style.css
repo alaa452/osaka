@@ -1,55 +1,67 @@
 :root {
     --mainColor: #ff206e;
     --secondColor: rgba(255, 255, 255, 0.75);
-    --mainFontFamily: 'Open Sans','Times New Roman';
+    --mainFontFamily: 'Open Sans', 'Times New Roman';
 }
-.openSans-font{
+
+.openSans-font {
     font-family: var(--mainFontFamily);
 
 }
-.mainColor{
+
+.mainColor {
     color: var(--mainColor);
 }
-.fw_14{
+
+.fw_14 {
     font-size: 14px;
 }
 
-.hero{
+.hero {
     background-image: url(./../assets/image/hero/bg.jpg);
     background-size: cover;
     background-position: center -100px;
 }
-.ls-1{
+
+.ls-1 {
     letter-spacing: 1.5px;
 }
-.fw-16{
+
+.fw-16 {
     font-size: 16px;
 }
+
 .navbar-nav .nav-item a.active {
     color: var(--mainColor) !important;
 }
-.fw_48{
+
+.fw_48 {
     font-size: 48px;
 }
-.fw_40{
+
+.fw_40 {
     font-size: 40px;
 }
-.fs-24{
+
+.fs-24 {
     font-size: 24px;
 }
-.fw_ultra-bold{
+
+.fw_ultra-bold {
     font-weight: 800;
 }
+
 .About,
-.portfolio{
+.portfolio {
     background-image: url(./image/About/light_dot.jpg);
 }
-.color-dark{
-    color:#000000;
+
+.color-dark {
+    color: #000000;
 }
 
-.mt_20{
-    margin-top:30px ;
+.mt_20 {
+    margin-top: 30px;
 }
 
 
@@ -66,6 +78,42 @@
     border: none;
 }
 
-.portfolio .nav-tabs{
+.portfolio .nav-tabs {
     border-bottom: none;
+}
+
+.testimonials .carousel-indicators [data-bs-target] {
+    border-radius: 50%;
+    width: 5px;
+    height: 5px;
+    background-color: #000;
+}
+.testimonial img{
+    width: 100px !important;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+    border: 2px solid #fff;
+    transition: all 0.3s ease-in-out;
+}
+
+.carousel-item{
+    border: 2px solid #f4f4f4;
+}
+
+.client-image {
+    margin-top: -3rem;
+    margin-left: auto;
+    margin-bottom: 1.5rem;
+    margin-right: auto;
+    width: 85px;
+}
+
+.carousel-indicators{
+    bottom: -40px;
+
+}
+.fs-12{
+    font-size: 12px;
+}
+.bg-light-gray{
+    color: #555555;
 }

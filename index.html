@@ -26,7 +26,7 @@
 
 <body>
 
-    <nav class="navbar navbar-expand-lg position-fixed w-100 bg-black">
+    <nav class="navbar navbar-expand-lg position-fixed w-100 bg-black z-3">
         <div class="container-fluid">
             <a class="navbar-brand openSans-font text-light fw-semibold ls-1 fw-16" href="#">OSAKA</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
@@ -121,10 +121,12 @@
                 <button class="nav-link active text-uppercase fw-semibold" id="nav-All-tab" data-bs-toggle="tab"
                     data-bs-target="#nav-All" type="button" role="tab" aria-controls="nav-All"
                     aria-selected="true">All</button>
-                <button class="nav-link text-uppercase fw-semibold" id="nav-div-tab" data-bs-toggle="tab" data-bs-target="#nav-div"
-                    type="button" role="tab" aria-controls="nav-div" aria-selected="false">div</button>
-                <button class="nav-link text-uppercase fw-semibold" id="nav-Web-tab" data-bs-toggle="tab" data-bs-target="#nav-Web"
-                    type="button" role="tab" aria-controls="nav-Web" aria-selected="false">Web</button>
+                <button class="nav-link text-uppercase fw-semibold" id="nav-div-tab" data-bs-toggle="tab"
+                    data-bs-target="#nav-div" type="button" role="tab" aria-controls="nav-div"
+                    aria-selected="false">div</button>
+                <button class="nav-link text-uppercase fw-semibold" id="nav-Web-tab" data-bs-toggle="tab"
+                    data-bs-target="#nav-Web" type="button" role="tab" aria-controls="nav-Web"
+                    aria-selected="false">Web</button>
                 <button class="nav-link text-uppercase fw-semibold" id="nav-Design-tab" data-bs-toggle="tab"
                     data-bs-target="#nav-Design" type="button" role="tab" aria-controls="nav-Design"
                     aria-selected="false">Design</button>
@@ -218,6 +220,95 @@
                 </div>
             </div>
         </div>
+    </section>
+
+    <section class="testimonials py-5 text-center">
+        <div class="title text-center mb-4">
+            <h2 class="text-uppercase openSans-font fw_40 ls-1 fw_ultra-bold color-dark lh-lg">Testimonials</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+        </div>
+
+        <div class="container">
+            <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+                        aria-label="Slide 4"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"
+                        aria-label="Slide 5"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active mt-5" data-bs-interval="2000">
+                        <div class="testimonial OpenSans-font">
+                            <div class="client-image">
+                                <img src="./assets/image/testimonials/Olivia.jpg" class="img-thumbnail rounded-circle">
+                            </div>
+
+                            <h5 class="OpenSans-font fw-16 fw-semibold">Olivia Nealon</h5>
+                            <h6 class="OpenSans-font fs-12 fw-semibold bg-light-gray">Web Designer</h6>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate quasi eius maiores
+                                adipisci minima. Quidem, exercitationem quaerat illo natus explicabo, voluptatum ipsa,
+                                voluptatem deserunt nesciunt non qui ex placeat odit!</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item mt-5" data-bs-interval="2000">
+                        <div class="testimonial">
+                            <div class="client-image">
+                                <img src="./assets/image/testimonials/maxWell.jpg" class="img-thumbnail rounded-circle">
+                            </div>
+
+                            <h5 class="OpenSans-font fw-16 fw-semibold">MaxWell Deo</h5>
+                            <h6 class="OpenSans-font fs-12 fw-semibold bg-light-gray">Graphics Designer</h6>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate quasi eius maiores
+                                adipisci minima. Quidem, exercitationem quaerat illo natus explicabo, voluptatum ipsa,
+                                voluptatem deserunt nesciunt non qui ex placeat odit!</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item mt-5" data-bs-interval="2000">
+                        <div class="testimonial">
+                            <div class="client-image">
+                                <img src="./assets/image/testimonials/Robin.jpg" class="img-thumbnail rounded-circle">
+                            </div>
+                            <h5 class="OpenSans-font fw-16 fw-semibold">Robin Perty</h5>
+                            <h6 class="OpenSans-font fs-12 fw-semibold bg-light-gray">Senior Designer</h6>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate quasi eius maiores
+                                adipisci minima. Quidem, exercitationem quaerat illo natus explicabo, voluptatum ipsa,
+                                voluptatem deserunt nesciunt non qui ex placeat odit!</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item mt-5" data-bs-interval="2000">
+                        <div class="testimonial">
+                            <div class="client-image">
+                                <img src="./assets/image/testimonials/Emili.jpg" class="img-thumbnail rounded-circle">
+                            </div>
+                            <h5 class="OpenSans-font fw-16 fw-semibold">Emili chapen</h5>
+                            <h6 class="OpenSans-font fs-12 fw-semibold bg-light-gray">Graphics Designer</h6>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate quasi eius maiores
+                                adipisci minima. Quidem, exercitationem quaerat illo natus explicabo, voluptatum ipsa,
+                                voluptatem deserunt nesciunt non qui ex placeat odit!</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item mt-5" data-bs-interval="2000">
+                        <div class="testimonial">
+                            <div class="client-image">
+                                <img src="./assets/image/testimonials/Adrian.jpg" class="img-thumbnail rounded-circle">
+                            </div>
+                            <h5 class="OpenSans-font fw-16 fw-semibold">Adrian Hasson</h5>
+                            <h6 class="OpenSans-font fs-12 fw-semibold bg-light-gray">Web Designer</h6>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate quasi eius maiores
+                                adipisci minima. Quidem, exercitationem quaerat illo natus explicabo, voluptatum ipsa,
+                                voluptatem deserunt nesciunt non qui ex placeat odit!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
     </section>
 
 
