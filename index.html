@@ -15,61 +15,64 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
         rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <!-- custome css -->
     <link rel="stylesheet" href="./assets/style.css">
 </head>
 
 <body>
-<!-- test -->
-    <nav class="navbar navbar-expand-lg bg_mainColor">
-        <div class="container">
-            <a class="navbar-brand fw-bolder" href="#">Hekto</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
+
+    <nav class="navbar navbar-expand-lg position-fixed w-100">
+        <div class="container-fluid">
+            <a class="navbar-brand openSans-font text-light fw-semibold ls-1 fw-16" href="#">OSAKA</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <form class="d-flex ms-auto " role="search">
-                    <input class="form-control me-2 rounded_s1" type="search" placeholder="Search"
-                        aria-label="Search" />
-                    <button class="btn btn-outline-success rounded_s1" type="submit">Search</button>
-                </form>
-
-                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active text_secondColor" aria-current="page" href="#">Home</a>
+            <div class="collapse navbar-collapse position-fixed w-100" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 pe-5">
+                    <li class="nav-item openSans-font">
+                        <a class="nav-link active text-light text-uppercase fw_14" aria-current="page" href="#">Home</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link text_secondColor" href="#">Link</a>
+                    <li class="nav-item openSans-font text-uppercase">
+                        <a class="nav-link text-light fw_14" href="#">About</a>
                     </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle text_secondColor" href="#" role="button"
-                            data-bs-toggle="dropdown" aria-expanded="false">
-                            Dropdown
-                        </a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#">Action</a></li>
-                            <li><a class="dropdown-item" href="#">Another action</a></li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li><a class="dropdown-item" href="#">Something else here</a></li>
-                        </ul>
+                    <li class="nav-item openSans-font text-uppercase">
+                        <a class="nav-link text-light fw_14" href="#">Services</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link text_secondColor" href="#"><i class="fa-solid fa-circle-half-stroke"></i></a>
+                    <li class="nav-item openSans-font text-uppercase">
+                        <a class="nav-link text-light fw_14" href="#">Portfolio</a>
                     </li>
-
+                    <li class="nav-item openSans-font text-uppercase">
+                        <a class="nav-link text-light fw_14" href="#">Price</a>
+                    </li>
+                    <li class="nav-item openSans-font text-uppercase">
+                        <a class="nav-link text-light fw_14" href="#">Clients</a>
+                    </li>
+                    <li class="nav-item openSans-font text-uppercase">
+                        <a class="nav-link text-light fw_14" href="#">Blog</a>
+                    </li>
+                    <li class="nav-item openSans-font text-uppercase">
+                        <a class="nav-link text-light fw_14" href="#">Contact</a>
+                    </li>
                 </ul>
-
             </div>
         </div>
     </nav>
+    <section class="hero vh-100">
+        <div class="hero-content">
+            <div class="container d-flex flex-column justify-content-center vh-100">
+                <h1 class="text-light fw_ultra-bold mb-3 openSans-font fw_48 text-uppercase ">Robin Steel</h1>
+                <p class="text-white openSans-font">Developer, Graphics & Web Design</p>
+                <a href="#" class="mainColor text-decoration-none openSans-font">View Portfolio</a>
+            </div>
 
-
-
-
-
+        </div>
+    </section>
 
 
 

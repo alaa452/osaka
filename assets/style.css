@@ -1,45 +1,52 @@
 :root {
-    --mainColor: #7B3FF2;
+    --mainColor: #ff206e;
     --secondColor: rgba(255, 255, 255, 0.75);
-    --mainFontFamily: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    --mainFontFamily: 'Open Sans','Times New Roman';
 }
-
-.bg_mainColor{
-    background-color: var(--mainColor);
-}
-
-.text_secondColor{
-    color: var(--secondColor);
-}
-
-.navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
-    color: #ffffff;
-    font-weight: 600;
-}
-.nav-link{
+.openSans-font{
     font-family: var(--mainFontFamily);
+
 }
-.nav-link:focus, .nav-link:hover {
-    color: #ffffff;
-    font-weight: 600;
-    transition: color 0.4s ease;
+.mainColor{
+    color: var(--mainColor);
+}
+.fw_14{
+    font-size: 14px;
 }
 
-.btn {
-    background-color: #ffffff;
-    color: black;
-    font-family: var(--mainFontFamily);
+.hero{
+    background-image: url(./../assets/image/hero/bg.jpg);
+    background-size: cover;
+    background-position: center -100px;
+}
+.ls-1{
+    letter-spacing: 1.5px;
+}
+.fw-16{
+    font-size: 16px;
+}
+.navbar-nav .nav-item a.active {
+    color: var(--mainColor) !important;
+}
+.fw_48{
+    font-size: 48px;
+}
+.fw_40{
+    font-size: 40px;
+}
+.fs-24{
+    font-size: 24px;
+}
+.fw_ultra-bold{
+    font-weight: 800;
+}
+.About{
+    background-image: url(./image/About/light_dot.jpg);
+}
+.color-dark{
+    color:#000000;
 }
 
-.rounded_s1{
-    border-radius: 1.2rem;
-}
-
-.navbar-brand{
-    color: #ffffff;
-    
-}
-
-.form-control {
-    width: 65%;
+.mt_20{
+    margin-top:30px ;
 }
